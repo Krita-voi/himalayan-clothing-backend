@@ -1,0 +1,27 @@
+[
+{
+    "id":"1",
+    "name":"Oversized Graphic Tee",
+    "category":"tees",
+    "price":"Rs.1500",
+    "image":""
+},{
+    "id":"2",
+    "name":"Heavyweight Sweatpants",
+    "category":"bottom-wear",
+    "price":"Rs.2100",
+    "image":""
+},{
+    "id":"3",
+    "name":"Cap",
+    "category":"accessories",
+    "price":"Rs.800",
+    "image":""
+    
+},{
+    "id":"4",
+    "name":"jacket",
+    "category":"top-wear",
+    "price":"Rs.2800",
+    "image":""
+}]
