@@ -1,27 +1,57 @@
 [
-{
-    "id":"1",
-    "name":"Oversized Graphic Tee",
-    "category":"tees",
-    "price":"Rs.1500",
-    "image":""
-},{
-    "id":"2",
-    "name":"Heavyweight Sweatpants",
-    "category":"bottom-wear",
-    "price":"Rs.2100",
-    "image":""
-},{
-    "id":"3",
-    "name":"Cap",
-    "category":"accessories",
-    "price":"Rs.800",
-    "image":""
-    
-},{
-    "id":"4",
-    "name":"jacket",
-    "category":"top-wear",
-    "price":"Rs.2800",
-    "image":""
-}]
+  {
+    "id": "1",
+    "name": "Oversized Graphic Tee",
+    "category": "tees",
+    "price": 1500,
+    "image": "https://images.pexels.com/photos/37305308/pexels-photo-37305308.jpeg",
+    "description": [
+      "OVERSIZED FIT",
+      "UNISEX",
+      "DIGITAL PRINT",
+      "MADE IN NEPAL",
+      "100% COTTON"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Heavyweight Sweatpants",
+    "category": "bottom-wear",
+    "price": 2100,
+    "image": "https://images.pexels.com/photos/7936548/pexels-photo-7936548.jpeg",
+    "description": [
+      "RELAXED FIT",
+      "UNISEX",
+      "ELASTIC WAISTBAND",
+      "MADE IN NEPAL",
+      "80% COTTON, 20% POLYESTER"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Cap",
+    "category": "accessories",
+    "price": 800,
+    "image": "https://images.pexels.com/photos/1451162/pexels-photo-1451162.jpeg",
+    "description": [
+      "ADJUSTABLE STRAP",
+      "UNISEX",
+      "EMBROIDERED LOGO",
+      "MADE IN NEPAL"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Jacket",
+    "category": "top-wear",
+    "price": 2800,
+    "image": "https://images.pexels.com/photos/16428734/pexels-photo-16428734.jpeg",
+    "description": [
+      "STRAIGHT FIT",
+      "UNISEX",
+      "DIGITAL PRINT",
+      "MADE IN NEPAL",
+      "100% FRENCH TERRY COTTON"
+    ]
+  }
+]
